@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#020502">
+  <title>Digital Archive // Welcome</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="matrix-bg" aria-hidden="true"></canvas>
+
+  <!-- EKRAN STARTOWY -->
+  <section id="boot-screen" class="boot-screen">
+    <div class="boot-center">
+      <!-- Na razie symbol ☣; później można podmienić go na własny GIF -->
+      <div class="biohazard" aria-label="Biohazard">☣</div>
+      <div class="boot-lines">
+        <p>DOWNLOAD COMPLETE</p>
+        <p>DATE: <span id="boot-date">--.--.----</span></p>
+        <p>TIME: <span id="boot-time">--:--:--</span></p>
+        <p class="welcome-line">WITAJ<span class="dots"></span></p>
+      </div>
+      <div class="boot-progress"><span></span></div>
+      <p class="boot-hint">PRESS ANY KEY / CLICK TO ENTER</p>
+    </div>
+    <div class="boot-corner">PERSONAL DIGITAL ARCHIVE // INITIALIZING</div>
+  </section>
+
+  <!-- WŁAŚCIWA STRONA -->
+  <main id="site" class="site hidden">
+    <div class="ticker">
+      <div class="ticker-track">
+        <span>WELCOME TO MY DIGITAL ARCHIVE</span><b>✳</b>
+        <span>HARDWARE • SOFTWARE • CONSOLES • MEMORIES</span><b>✳</b>
+        <span>WELCOME TO MY DIGITAL ARCHIVE</span><b>✳</b>
+        <span>HARDWARE • SOFTWARE • CONSOLES • MEMORIES</span><b>✳</b>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="logo-mark">☣</div>
+      <div class="masthead-title">
+        <div class="small-label">INDEPENDENT PERSONAL DATABASE</div>
+        <h1>DIGITAL ARCHIVE</h1>
+        <div class="sub-title">A PLACE FOR MACHINES, MEMORIES & OLD TECHNOLOGY</div>
+      </div>
+      <div class="system-box">
+        <span class="status-light"></span>
+        SYSTEM ONLINE
+        <small id="site-clock">--:--:--</small>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <section class="frame profile-frame">
+          <h2 class="frame-heading">SYSTEM INFO</h2>
+          <div class="profile-symbol">X</div>
+          <p><strong>USER:</strong> ARCHIVIST</p>
+          <p><strong>STATUS:</strong> ONLINE</p>
+          <p><strong>LOCATION:</strong> DIGITAL SPACE</p>
+          <p><strong>VERSION:</strong> 1.0</p>
+        </section>
+
+        <section class="frame">
+          <h2 class="frame-heading">NAVIGATION</h2>
+          <nav class="side-nav">
+            <a href="#home">01 / HOME</a>
+            <a href="#computers">02 / COMPUTERS</a>
+            <a href="#consoles">03 / CONSOLES</a>
+            <a href="#hardware">04 / HARDWARE</a>
+            <a href="#software">05 / SOFTWARE</a>
+            <a href="#gallery">06 / GALLERY</a>
+            <a href="#about">07 / ABOUT</a>
+          </nav>
+        </section>
+
+        <section class="frame mini-status">
+          <h2 class="frame-heading">CURRENT DATE</h2>
+          <p id="sidebar-date">--.--.----</p>
+          <div class="tiny-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </section>
+      </aside>
+
+      <section class="main-column">
+        <section id="home" class="frame welcome-frame">
+          <div class="frame-heading heading-spread">
+            <span>WELCOME / MAIN TERMINAL</span>
+            <span>NO. 0001</span>
+          </div>
+          <div class="welcome-content">
+            <div>
+              <div class="green-kicker">YOU HAVE ENTERED THE ARCHIVE</div>
+              <h2>Welcome to<br><em>my digital world.</em></h2>
+              <p>This is a personal archive dedicated to technology, computers, consoles, software and everything worth preserving.</p>
+              <a class="xp-button" href="#computers">EXPLORE ARCHIVE <span>»</span></a>
+            </div>
+            <div class="xbox-orb" aria-label="Decorative green orb"><span>X</span></div>
+          </div>
+          <div class="welcome-bottom">
+            <span>EST. 2026</span><span>BUILT WITH CURIOSITY</span><span>ARCHIVE STATUS: ACTIVE</span>
+          </div>
+        </section>
+
+        <section class="frame directory-frame">
+          <h2 class="frame-heading">DIRECTORY / SELECT A CATEGORY</h2>
+          <div class="directory-grid">
+            <a class="directory-item" id="computers" href="#computers">
+              <span class="directory-number">01</span><span class="directory-icon">▣</span>
+              <strong>COMPUTERS</strong><small>PCs, laptops & systems</small>
+            </a>
+            <a class="directory-item" id="consoles" href="#consoles">
+              <span class="directory-number">02</span><span class="directory-icon">⌑</span>
+              <strong>CONSOLES</strong><small>PlayStation, Xbox & more</small>
+            </a>
+            <a class="directory-item" id="hardware" href="#hardware">
+              <span class="directory-number">03</span><span class="directory-icon">◈</span>
+              <strong>HARDWARE</strong><small>Components & accessories</small>
+            </a>
+            <a class="directory-item" id="software" href="#software">
+              <span class="directory-number">04</span><span class="directory-icon">▤</span>
+              <strong>SOFTWARE</strong><small>Operating systems & apps</small>
+            </a>
+            <a class="directory-item" id="gallery" href="#gallery">
+              <span class="directory-number">05</span><span class="directory-icon">▧</span>
+              <strong>GALLERY</strong><small>Photos & collection</small>
+            </a>
+            <a class="directory-item" id="about" href="#about">
+              <span class="directory-number">06</span><span class="directory-icon">ⓘ</span>
+              <strong>ABOUT</strong><small>About this archive</small>
+            </a>
+          </div>
+        </section>
+
+        <section class="frame latest-frame">
+          <h2 class="frame-heading">LATEST TRANSMISSION</h2>
+          <p class="transmission-text"><span class="status-light"></span> Archive initialized successfully. More entries coming soon...</p>
+        </section>
+      </section>
+
+      <aside class="rightbar">
+        <section class="frame">
+          <h2 class="frame-heading">ARCHIVE STATS</h2>
+          <div class="stat"><span>DATABASE</span><b>ONLINE</b></div>
+          <div class="stat"><span>ENTRIES</span><b>000</b></div>
+          <div class="stat"><span>LAST UPDATE</span><b>2026</b></div>
+        </section>
+        <section class="frame quote-frame">
+          <h2 class="frame-heading">SYSTEM MESSAGE</h2>
+          <p>“Old technology never really disappears. It becomes history.”</p>
+          <div class="quote-symbol">X</div>
+        </section>
+        <section class="frame">
+          <h2 class="frame-heading">QUICK LINKS</h2>
+          <a class="quick-link" href="#computers">» Hardware database</a>
+          <a class="quick-link" href="#consoles">» Console collection</a>
+          <a class="quick-link" href="#gallery">» Photo gallery</a>
+        </section>
+      </aside>
+    </div>
+
+    <footer class="footer">
+      <span>© 2026 DIGITAL ARCHIVE</span>
+      <span>MADE FOR THE LOVE OF OLD TECHNOLOGY</span>
+      <a href="#home">BACK TO TOP ↑</a>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
